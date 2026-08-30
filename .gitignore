@@ -1,0 +1,11 @@
+# Compiled Java class files
+bin/
+*.class
+
+# Logs & temp files
+*.log
+manifest.txt
+.system_generated/
+.idea/
+*.iml
+.vscode/
